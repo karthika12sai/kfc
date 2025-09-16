@@ -1,0 +1,22 @@
+.table{
+    width:35%;
+    height: 380px;
+    border: 1px solid black;
+    padding: 20px;
+    margin-left: 30%;
+    background-color:rgb(8, 144, 223);
+    color:black;
+    border-radius: 20px;
+
+}
+.table .but{
+    margin-left: 40%;
+    width: 25%;
+    height: 35px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+}
+.tab{
+    margin-left: 32%;
+}

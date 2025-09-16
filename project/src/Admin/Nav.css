@@ -1,0 +1,39 @@
+.nav{
+    width: 20%;
+    height: 100vh;
+    background-color:aqua;
+    color:black;
+    text-align: center;
+    position: fixed;
+}
+.d1 .btn{
+    margin-left:450px;
+}
+.k1{
+    width: 40%;
+    height: 300px;
+    background-color:gray;
+    color: black;
+    border-radius: 20px;
+    margin-left: 300px;
+}
+.k1 input{
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+}
+.k1 .bn{
+    margin-right: 70px;
+    background-color: red;
+    color: black;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+table{
+    margin-left:300px
+}
+
+table tbody{
+    margin-left: 300px;
+}

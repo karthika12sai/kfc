@@ -1,0 +1,49 @@
+.btm{
+    width: 20%;
+    height: 30px;
+    border-radius: 15px;
+    text-align:start ;
+
+}
+.btm .bn {
+   margin-right: 50%;
+}
+.bts{
+    margin-left: 30%;
+    width: 30%;
+    border-radius: 20px;
+    height: 40px;
+
+ }
+ .bst{
+    margin-left: 30%;
+    width: 40%;
+    border-radius: 20px;
+    height: 40px;
+
+ }
+ .cl h6{
+    font-size: 13px;
+ }
+ a{
+   text-decoration: none;
+   color: black;
+ }
+ 
+ .g .btn{
+   width: 80%;
+   margin-left: 20px;
+
+ }
+ .jack{
+   position: fixed;
+   z-index: 1;
+   margin-top:-30px ;
+}
+.cap{
+   position: fixed;
+   margin-top: 50px;
+}
+.dop{
+   margin-top: 20px;
+}
